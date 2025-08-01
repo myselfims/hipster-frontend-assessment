@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.theme1 {
+  @apply bg-white text-white font-sans;
+}
+
+.theme2 {
+  @apply bg-gray-900 text-white font-serif;
+}
+
+.theme3 {
+  @apply bg-yellow-100 text-purple-300 font-pacifico;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+  .font-pacifico {
+    font-family: 'Pacifico', cursive;
+  }
+}
